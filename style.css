@@ -1,0 +1,50 @@
+.footer-box {
+background-color:rgb(218, 112, 112);
+color: black;
+text-align: center;
+margin-top: 50px;
+margin-bottom: 50px;
+margin: 40px;
+padding: 10px;
+}
+
+footer h4 {
+    letter-spacing: 2px;
+    color: #111;
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f8f8f8;
+    color: #222;
+}
+
+
+
+.navbar {
+    padding: 15px 0;
+    background: #080808 !important;
+}
+
+.navbar-brand {
+    font-size: 24px;
+    letter-spacing: 2px;
+}
+
+.nav-link {
+    color: #fff !important;
+    margin-left: 15px;
+    transition: 0.3s;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: #d4af37 !important;
+}
